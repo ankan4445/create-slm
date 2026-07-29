@@ -1,0 +1,44 @@
+Learning Bengali - A Beginner's Phrasebook
+Bengali (বাংলা) is written left to right. Translations here are for learning practice;
+verify them with a fluent speaker before any real-world or customer-facing use.
+
+== Greetings ==
+নমস্কার (nomoshkar) - Hello
+শুভ সকাল (shubho shokal) - Good morning
+শুভ রাত্রি (shubho ratri) - Good night
+বিদায় (biday) - Goodbye
+আবার দেখা হবে (abar dekha hobe) - See you again
+
+== Polite words ==
+ধন্যবাদ (dhonnobad) - Thank you
+অনুগ্রহ করে (onugroho kore) - Please
+দুঃখিত (dukkhito) - Sorry
+হ্যাঁ (hyan) - Yes
+না (na) - No
+
+== Everyday phrases ==
+আপনি কেমন আছেন? (apni kemon achhen?) - How are you? (formal)
+তুমি কেমন আছো? (tumi kemon achho?) - How are you? (informal)
+আমি ভালো আছি (ami bhalo achhi) - I am well
+আপনার নাম কি? (apnar naam ki?) - What is your name?
+আমার নাম রাহুল (amar naam rahul) - My name is Rahul
+আমি বাংলা শিখছি (ami bangla shikhchhi) - I am learning Bengali
+আমি বুঝতে পারছি না (ami bujhte parchhi na) - I do not understand
+আবার বলুন (abar bolun) - Please say it again
+এটা কত? (eta koto?) - How much is this?
+পানি কোথায়? (pani kothay?) - Where is the water?
+
+== Numbers ==
+এক (ek) - one
+দুই (dui) - two
+তিন (tin) - three
+চার (char) - four
+পাঁচ (panch) - five
+
+== A short dialogue ==
+রিয়া: নমস্কার! তুমি কেমন আছো?
+রাহুল: আমি ভালো আছি, ধন্যবাদ। তুমি?
+রিয়া: আমিও ভালো আছি। তুমি কি বাংলা শেখো?
+রাহুল: হ্যাঁ, আমি বাংলা শিখছি।
+রিয়া: খুব ভালো! আবার দেখা হবে।
+রাহুল: বিদায়!
